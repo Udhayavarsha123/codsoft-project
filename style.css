@@ -1,0 +1,298 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+/* Navigation */
+header {
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span, footer span {
+    color: #00d4ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #00d4ff;
+}
+
+/* Landing Page */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #11182b, #182e55);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #00d4ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.hero p {
+    line-height: 1.8;
+    color: #c5cce0;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bce4;
+    color: #07101f;
+    padding: 13px 25px;
+    border-radius: 6px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    color: #00d4ff;
+    margin-bottom: 25px;
+}
+
+.section > p {
+    max-width: 750px;
+    margin: auto;
+    color: #c5cce0;
+    line-height: 1.8;
+}
+
+/* Calculator */
+.calculator-section {
+    background: #11182b;
+}
+
+.calculator {
+    width: 320px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #202b42;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #0005;
+}
+
+#display {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 15px;
+    background: #0b1020;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    text-align: right;
+    padding: 15px;
+    font-size: 27px;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+    background: #35435f;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background: #526685;
+}
+
+.buttons .operator {
+    background: #087eae;
+}
+
+.buttons .clear {
+    background: #d94b5b;
+}
+
+.buttons .equal {
+    background: #00c98d;
+    color: #07101f;
+}
+
+/* Portfolio */
+.portfolio-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #17233b;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.profile {
+    min-width: 200px;
+    text-align: center;
+}
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    background: linear-gradient(135deg, #00d4ff, #6557e8);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.profile p {
+    color: #b5c2d9;
+    margin-top: 10px;
+}
+
+.portfolio-info h3 {
+    color: #00d4ff;
+    margin: 15px 0;
+}
+
+.portfolio-info p,
+.portfolio-info li {
+    color: #c5cce0;
+    line-height: 1.8;
+}
+
+.portfolio-info ul {
+    padding-left: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #087eae;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #080d19;
+}
+
+footer p {
+    color: #aab4c8;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media(max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .portfolio-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .portfolio-info {
+        width: 100%;
+    }
+}
+
+@media(max-width: 400px) {
+    .calculator {
+        width: 100%;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+}
